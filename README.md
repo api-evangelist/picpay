@@ -87,7 +87,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Picpay Domain Security](https://apis.io/security/picpay/picpay-domain-security/)
+- [PicPay Domain Security](https://apis.io/security/picpay/picpay-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PicPay Plans Pricing](https://apis.io/plans/picpay/picpay-plans-pricing/)
 
 ## Where to find this API
 
@@ -95,6 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.picpay.com)
 - [Documentation](https://picpay.github.io/picpay-docs-digital-payments/)
+- [Pricing](https://picpay.com/pt-br/sala-de-imprensa/institucional/pricing-ipo)
 - [Support](https://meu.picpay.com/ajuda)
 - [Blog](https://blog.picpay.com/)
 - [Terms of service](https://meu.picpay.com/termos-de-uso)
@@ -103,18 +110,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 19.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 63.4 |
+| Discoverability | 71.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 6.4** — agent-aware
+**Agent readiness 3.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -137,8 +144,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.3** — Payments
+**Regulatory alignment 8.9** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/picpay/](https://apis.io/providers/picpay/).
 
